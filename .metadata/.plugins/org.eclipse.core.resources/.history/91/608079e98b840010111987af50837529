@@ -1,0 +1,40 @@
+package com.intervaldoNumeros;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+public class Main {
+
+	public static void main(String[] args) {
+		Scanner teclado = new Scanner(System.in);
+		System.out.println("Escolha um primeiro número: ");
+		int numero1 = teclado.nextInt();
+		int numero2;
+		do {
+			System.out.println("Escolha um segundo número (Tem que ser maior que o primeiro): ");
+			System.out.println();
+			numero2 = teclado.nextInt();
+			if (numero1 >= numero2) {
+				System.out.println("Erro! O segundo número tem que ser maior que o primeiro.");
+			}
+		} while (numero1 >= numero2);
+		
+		System.out.printf("O primeiro número é %d e o segundo é %d", numero1, numero2);
+		
+		System.out.println("Escolha impar ou par: ");
+		String parOuImpar;
+		do {
+			parOuImpar = teclado.nextLine();
+			if (parOuImpar.equalsIgnoreCase("impar")) {
+				System.out.println("Você escolheu impar.");
+			} else if (parOuImpar.equalsIgnoreCase("par")) {
+				System.out.println("Você escolheu par.");
+			} else {
+				System.out.println("Opção inválida, escolha 'par' ou 'impar'");
+			}
+		} while(parOuImpar != "impar" && parOuImpar != "par");
+		
+	}
+
+}
